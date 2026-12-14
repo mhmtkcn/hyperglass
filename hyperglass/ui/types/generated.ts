@@ -624,6 +624,7 @@ export interface TracerouteHop {
   best_rtt: number | null;
   country: string | null;
   display_ip: string | null;
+  extra_rtts: (number | null)[];
   hop_number: number;
   hostname: string | null;
   ip_address: string | null;

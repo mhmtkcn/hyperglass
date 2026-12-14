@@ -1434,6 +1434,19 @@
             }
           ]
         },
+        "extra_rtts": {
+          "items": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "type": "array"
+        },
         "hop_number": {
           "type": "integer"
         },
@@ -1470,7 +1483,7 @@
         "loss_pct": {
           "anyOf": [
             {
-              "type": "integer"
+              "type": "number"
             },
             {
               "type": "null"
@@ -1566,6 +1579,7 @@
         "rtt1",
         "rtt2",
         "rtt3",
+        "extra_rtts",
         "loss_pct",
         "sent_count",
         "last_rtt",
