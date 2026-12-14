@@ -514,6 +514,10 @@ export interface ThemeFonts {
  */
 export interface QueryResponse {
   /**
+   * Seconds left in the query cache.
+   */
+  cache_remaining: number | null;
+  /**
    * `true` if the response is from a previously cached query.
    */
   cached: boolean;
